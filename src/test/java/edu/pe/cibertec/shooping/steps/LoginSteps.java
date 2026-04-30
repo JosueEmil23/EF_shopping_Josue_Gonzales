@@ -1,13 +1,16 @@
 package edu.pe.cibertec.shooping.steps;
 
 import edu.pe.cibertec.shooping.tasks.Login;
+import edu.pe.cibertec.shooping.ui.CatalogPage;
 import edu.pe.cibertec.shooping.ui.TheMainScreen;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.actors.OnStage;
+import net.serenitybdd.screenplay.waits.WaitUntil;
 
 import static net.serenitybdd.screenplay.GivenWhenThen.seeThat;
+import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
 import static org.hamcrest.Matchers.equalTo;
 
 public class LoginSteps {
