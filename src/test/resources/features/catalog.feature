@@ -12,5 +12,5 @@ Feature: Catalogo de productos
 
   Scenario: Filtrar Productos por categoria
     Given que el usuario esta en el catalogo
-    When selecciona la categoria "Electronica"
-    Then deberia ver solo productos de la categoria "Electronica"
+    When selecciona la categoria "Electrónica"
+    Then deberia ver solo productos de la categoria "Electrónica"
