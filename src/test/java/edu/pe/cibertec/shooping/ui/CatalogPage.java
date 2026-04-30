@@ -22,4 +22,10 @@ public class CatalogPage {
 
     public static final  Target PRODUCT_PRICE = Target.the("Precio del producto")
             .locatedBy("//android.widget.TextView[contains(@text, 'S/.') and @text='{0}']");
+
+    public static final Target ADD_TO_CART_BUTTON = Target.the("Botón agregar al carrito")
+            .locatedBy("(//androidx.compose.ui.platform.ComposeView//android.view.View[4]//android.widget.Button)[1]");
+
+    public static final Target CART_ICON = Target.the("Ícono del carrito")
+            .locatedBy("//*[contains(@text, 'Carrito') or contains(@text, 'cart') or contains(@text, 'Cart')]");
 }
